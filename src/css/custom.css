@@ -36,3 +36,15 @@
 .navbar {
   border-bottom: 2px solid var(--custom-accent-yellow);
 }
+
+@font-face {
+    font-family: 'Buwagat', sans-serif;
+    src: url('https://thearusianlanguage.vercel.app/fonts/Buwagat.ttf') format('truetype');
+    font-display: swap;
+}
+
+.semlek {
+  font-family: 'Buwagat', sans-serif;
+  direction: rtl;
+  unicode-bidi: bidi-override;
+}
