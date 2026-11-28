@@ -21,3 +21,13 @@
   align-items: center;
   justify-content: center;
 }
+
+@font-face {
+    font-family: Buwagat;
+    src: url('https://thearusianlanguage.vercel.app/fonts/Buwagat2.ttf') format('truetype');
+    font-display: swap
+}
+
+.semlek {
+  font-family: 'Buwagat';
+}
