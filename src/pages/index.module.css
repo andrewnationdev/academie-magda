@@ -23,13 +23,13 @@
 }
 
 @font-face {
-    font-family: "Buwa-Sem", sans-serif;
+    font-family: 'Buwa-Sem', sans-serif;
     src: url('https://thearusianlanguage.vercel.app/fonts/Buwa-Sem.ttf') format('truetype');
     font-display: swap;
 }
 
 .semlek {
-  font-family: "Buwa-Sem", sans-serif;
+  font-family: 'Buwa-Sem', sans-serif;
   direction: rtl;
   unicode-bidi: bidi-override;
 }
