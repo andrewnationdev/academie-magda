@@ -38,13 +38,13 @@
 }
 
 @font-face {
-    font-family: 'Buwagat', sans-serif;
-    src: url('https://thearusianlanguage.vercel.app/fonts/Buwagat2.ttf') format('truetype');
+    font-family: 'Buwagat';
+    src: url('https://thearusianlanguage.vercel.app/fonts/Buwagat.ttf') format('truetype');
     font-display: swap;
 }
 
 .semlek {
-  font-family: 'Buwagat', sans-serif;
+  font-family: 'Buwagat';
   direction: rtl;
   unicode-bidi: bidi-override;
 }
